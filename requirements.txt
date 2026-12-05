@@ -11,3 +11,4 @@ python-socks[asyncio]>=2.4.3
 
 pg8000>=1.30.5
 pillow>=10.0.0
+python-multipart
