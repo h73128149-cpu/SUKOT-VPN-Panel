@@ -33,7 +33,10 @@ def page_head(title: str, theme_color: str = "#0a0709", extra_css: str = "") -> 
 </head>
 """
 
-GLYPHS = open("/home/z/my-project/work/sukot/app_assets/glyph_map.css", encoding="utf-8").read()
+from pathlib import Path
+
+GLYPH_FILE = Path(__file__).resolve().parent.parent / "app_assets" / "glyph_map.css"
+GLYPHS = GLYPH_FILE.read_text(encoding="utf-8") if GLYPH_FILE.exists() else ""
 
 def base_css() -> str:
     return """
